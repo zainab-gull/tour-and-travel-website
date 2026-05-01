@@ -1,0 +1,35 @@
+export const MenuItems = [
+    {
+        title: "Home",
+        url: "/",
+        cName: "nav-links",
+        icons: "fa-solid fa-house-user"
+    },
+
+    {
+        title: "About",
+        url: "/about",
+        cName: "nav-links",
+        icons: "fa-solid fa-circle-info"
+    },
+
+    {
+        title: "Service",
+        url: "/service",
+        cName: "nav-links",
+        icons: "fa-solid fa-briefcase"
+    },
+
+    {
+        title: "Contacts",
+        url: "/contacts",
+        cName: "nav-links",
+        icons: "fa-solid fa-address-book"
+    },
+
+    {
+        title: "Sign Up",
+        url: "/",
+        cName: "nav-links-mobile",
+    }
+]
